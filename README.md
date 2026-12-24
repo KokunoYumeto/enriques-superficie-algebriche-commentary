@@ -1,41 +1,38 @@
 # A mathematical commentary on Federigo Enriques, *Le superficie algebriche* (1949)
 
-A chapter-by-chapter commentary on Enriques's treatise on algebraic surfaces, in English: what each chapter states and
-proves, section by section, in modern terms; the status of each proof (complete, sketched, stated without proof,
-assumed from earlier work); the places where a step or a statement needs to be completed or corrected, with the reason and
-a reference; worked examples; page references to the book. It covers the Introduzione and all eleven chapters (310 pages).
+A commentary in English on Enriques's treatise on algebraic surfaces, section by section: what the book proves, what it takes from earlier work and what is known today, with worked examples. Where a statement or a step needs a correction, it gives the
+complete reason: a calculation, an example or a reference. It covers the Introduction and all eleven chapters.
 
-It accompanies the edition of the book, which gives the Italian text as printed, a corrected Italian text and English
-translations: [KokunoYumeto/enriques-superficie-algebriche](https://github.com/KokunoYumeto/enriques-superficie-algebriche).
-Both texts and the commentary are also in one linked document on Hexagon: [2612.03254](https://hexagonmath.org/2612.03254).
+**Since 24 December 2026 the commentary is Part III of the edition of the book**, linked section by section with the Italian text and the English translation:
 
-- [Commentary, PDF](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary/releases/download/commentary-2026-12-22/Enriques_Superficie_algebriche_commentary.pdf)
-- [LaTeX source](commentary/): `main.tex` with Part 1 (Introduzione, Capitoli I–VI) and Part 2 (Capitoli VII–XI);
-  it compiles with LuaLaTeX.
-- [Audit records](audit/records/): the page-by-page audits the commentary is built from. For each range of pages:
-  `claims.csv` (every definition, theorem, lemma, formula and claim, with its status and, where one is needed, the
-  correction), `transcription_corrections.csv` (readings checked against the scans), `commentary.md` (the auditor's notes)
-  and `method_and_limits.md` (what was read and what could not be settled).
-- [Methodology](METHODOLOGY.md), with the prompts used.
+- [PDF of the edition](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/pdf/Enriques_Le_superficie_algebriche_Italian_English_Commentary.pdf); the commentary begins on PDF page 673
+- LaTeX: [Introduction and Chapters I–VI](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/tex/enriques_commentary_1.tex),
+  [Chapters VII–XI](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/tex/enriques_commentary_2.tex)
+- the edition is also [2612.03254 on Hexagon](https://hexagonmath.org/2612.03254)
+- [What changed on 24 December 2026](CHANGES_2026-12-24.md): two new sections on Chapter VIII, answers to questions that the book leaves open, and some remarks of ours that were wrong
+
+Maxim Leyenson scanned the book and gave us the scan. Without it neither the edition nor the commentary would exist. Pages 284 and 285, which are missing in that scan, were read in the scan of the
+[Edizione Nazionale delle Opere di Federigo Enriques](https://www.federigoenriques.org/).
+
+## What is in this repository
+
+- [Audit records](audit/records/): the notes of November 2026 from which the commentary was written. For each range of pages: `claims.csv` (every definition, theorem, lemma, formula and claim, with its status and, where one is needed, the correction),
+  `transcription_corrections.csv` (readings checked against the scan), `commentary.md` (the auditor's notes) and `method_and_limits.md` (what was read and what could not be settled). They stay as they were written: where they differ from the
+  commentary, the commentary holds.
+- [METHODOLOGY.md](METHODOLOGY.md): how the edition and the commentary were made, with the prompts used.
+- Earlier versions: [releases](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary/releases) with the commentary as a PDF of its own; its LaTeX is in the
+  [state of the repository of 22 December 2026](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary/tree/commentary-2026-12-22/commentary).
 
 ## How it was made
 
-The commentary is AI-produced. An AI model (ChatGPT, Pro mode) audited the published edition page by page against the
-scans of the 1949 print, in six audits (November 2026), and then wrote the commentary from those audits, checking the
-text and the scans wherever the audits disagreed. Some sentences of Part 1 were revised for the reader by another AI
-model (Claude Opus 5.5 at effort max, Anthropic, Message Batches API), and the wording of the whole commentary on 22 December
-2026 by Claude Opus 5.6 at effort max (Anthropic). No human mathematician has reviewed it. Errors certainly remain: please report them
-as issues, with the page.
-
-Pages 284–285 of the book are missing from the only available scan, so the commentary does not cover them.
+The commentary was written by AI models. ChatGPT in Pro mode (OpenAI) compared the edition page by page with the scan of the print, in six audits (November 2026), and wrote the commentary from its notes. Claude Opus 5.5 and Claude Opus 5.6 (Anthropic), both
+at effort max, revised the wording. In Chapter VIII, Sections 7 and 18 and most of Sections 2, 3, 6 and 8, and in Chapter X the end of Section 17, are by Claude Opus 5.6 at effort max; another instance (effort high) calculated these parts again. No human
+mathematician has reviewed the commentary. Some mistakes will remain: please report them as issues, with the page.
 
 ## Rights
 
-The commentary quotes Enriques's book, which is in the public domain in the European Union (Enriques died in 1946).
-To the extent that we hold rights in the AI-produced commentary and audit records, they are dedicated to the public
-domain under CC0 1.0. This work is published for educational, non-profit purposes, and we claim no rights we do not
-hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take
-it down.
+The commentary quotes Enriques's book, which is in the public domain in the European Union (Enriques died in 1946). To the extent that we hold rights in the AI-produced commentary and audit records, they are dedicated to the public domain under
+CC0 1.0. This work is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
 
 ---
 
